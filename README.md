@@ -11,7 +11,7 @@ Add this to your `.pre-commit-config.yaml`:
 ```yaml
 repos:
   - repo: https://github.com/halide/cmtk-pre-commit
-    rev: v0.2.0
+    rev: v0.2.1
     hooks:
       - id: cmtk
 ```
